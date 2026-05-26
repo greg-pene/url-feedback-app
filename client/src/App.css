@@ -1,0 +1,133 @@
+:root {
+  --btn-border: var(--border);
+}
+
+.page {
+  padding: 24px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 650;
+  color: var(--text-h);
+}
+
+.status {
+  font-size: 13px;
+  color: var(--text);
+  opacity: 0.9;
+  white-space: nowrap;
+}
+
+.statusValue {
+  font-family: var(--mono);
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.01);
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.muted {
+  color: var(--text);
+  opacity: 0.85;
+  margin: 0;
+}
+
+.label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.urlLink,
+.urlText {
+  display: block;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  font-family: var(--mono);
+  white-space: pre-wrap;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  border-radius: 10px;
+  padding: 12px;
+  color: var(--text-h);
+  text-decoration: none;
+}
+
+.urlLink:hover {
+  border-color: var(--accent-border);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.btn {
+  flex: 1 1 180px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--btn-border);
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+  font-weight: 650;
+  transition: border-color 0.2s, transform 0.02s;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent-border);
+}
+
+.btn.positive {
+  border-color: rgba(34, 197, 94, 0.5);
+}
+
+.btn.negative {
+  border-color: rgba(239, 68, 68, 0.5);
+}
+
+.btn.unknown {
+  border-color: rgba(148, 163, 184, 0.8);
+}
+
+.result {
+  margin-top: 14px;
+  font-size: 15px;
+  color: var(--text-h);
+}
+
+.resultDecision {
+  font-weight: 750;
+  font-family: var(--mono);
+}
+
+.resultReason {
+  color: var(--text);
+  opacity: 0.9;
+}
+
